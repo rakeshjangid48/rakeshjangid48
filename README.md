@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Rakesh 👋
 
-<!--
-**rakeshjangid48/rakeshjangid48** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Fresher  
+💻 Aspiring Software Developer  
+🌱 Currently learning Web Development  
+🚀 Building projects and looking for internship opportunities
 
-Here are some ideas to get you started:
+## Skills
+- HTML
+- CSS
+- JavaScript
+- Python
+- SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## Projects
+- Portfolio Website
 -->
